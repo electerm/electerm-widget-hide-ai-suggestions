@@ -1,6 +1,6 @@
 # 隐藏 AI 建议
 
-[English](README.md) | 中文 · [Electerm 文档](https://docs.electerm.org)
+[English](README.md) | 中文
 
 隐藏终端上方的 AI 建议列表。
 
