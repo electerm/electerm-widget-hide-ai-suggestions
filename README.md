@@ -1,6 +1,6 @@
 # Hide AI Suggestions
 
-English | [中文](README_CN.md) · [Electerm documentation](https://docs.electerm.org)
+English | [中文](README_CN.md)
 
 Hide the AI suggestion list that appears above the terminal.
 
